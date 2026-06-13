@@ -1,0 +1,13 @@
+name: Claude OAuth
+
+on:
+  workflow_dispatch:
+
+jobs:
+  claude-oauth-login:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Claude Code OAuth Login
+        uses: grll/claude-code-login@v1
+        with:
+          secrets-admin-pat: ${{ secrets.SECRETS_ADMIN_PAT }}
